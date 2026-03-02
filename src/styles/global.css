@@ -1,0 +1,27 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --primary: #ff6b9d;
+  --secondary: #c084fc;
+  --accent: #fbbf24;
+  --bg: #0f0a1e;
+  --surface: #1a1035;
+  --text: #f8fafc;
+  --text-muted: #94a3b8;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+#root {
+  min-height: 100vh;
+}

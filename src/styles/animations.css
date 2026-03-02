@@ -1,0 +1,75 @@
+/* 바운스 댄스 */
+@keyframes bounce {
+  0%, 100% { transform: translateY(0) rotate(0deg) scale(1); }
+  15% { transform: translateY(-30px) rotate(-8deg) scale(1.05); }
+  30% { transform: translateY(-50px) rotate(5deg) scale(1.1); }
+  45% { transform: translateY(-20px) rotate(-3deg) scale(1.02); }
+  60% { transform: translateY(-40px) rotate(7deg) scale(1.08); }
+  75% { transform: translateY(-15px) rotate(-5deg) scale(1.03); }
+}
+
+/* 스핀 댄스 */
+@keyframes spin {
+  0% { transform: rotate(0deg) scale(1); }
+  25% { transform: rotate(90deg) scale(1.1) translateY(-15px); }
+  50% { transform: rotate(180deg) scale(0.9); }
+  75% { transform: rotate(270deg) scale(1.1) translateY(-15px); }
+  100% { transform: rotate(360deg) scale(1); }
+}
+
+/* 웨이브 댄스 */
+@keyframes wave {
+  0%, 100% { transform: translateX(0) rotate(0deg); }
+  20% { transform: translateX(-25px) rotate(-10deg) scaleX(0.95); }
+  40% { transform: translateX(25px) rotate(10deg) scaleX(1.05); }
+  60% { transform: translateX(-15px) rotate(-6deg); }
+  80% { transform: translateX(15px) rotate(6deg); }
+}
+
+/* 쉐이크 댄스 */
+@keyframes shake {
+  0%, 100% { transform: translateX(0) translateY(0) rotate(0deg); }
+  10% { transform: translateX(-8px) translateY(-5px) rotate(-5deg); }
+  20% { transform: translateX(8px) translateY(-10px) rotate(5deg); }
+  30% { transform: translateX(-12px) translateY(-3px) rotate(-8deg) scaleX(1.08); }
+  40% { transform: translateX(12px) translateY(-8px) rotate(8deg) scaleX(0.92); }
+  50% { transform: translateX(-6px) translateY(-15px) rotate(-4deg); }
+  60% { transform: translateX(6px) translateY(-5px) rotate(4deg); }
+  70% { transform: translateX(-10px) translateY(-10px) rotate(-6deg); }
+  80% { transform: translateX(10px) translateY(-2px) rotate(6deg); }
+  90% { transform: translateX(-4px) translateY(-8px) rotate(-2deg); }
+}
+
+/* 음표 애니메이션 */
+@keyframes noteFloat1 {
+  0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+  100% { transform: translateY(-80px) translateX(20px) rotate(30deg); opacity: 0; }
+}
+@keyframes noteFloat2 {
+  0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+  100% { transform: translateY(-70px) translateX(-30px) rotate(-25deg); opacity: 0; }
+}
+@keyframes noteFloat3 {
+  0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+  100% { transform: translateY(-90px) translateX(10px) rotate(15deg); opacity: 0; }
+}
+
+/* 그림자 펄스 */
+@keyframes shadowPulse {
+  0%, 100% { transform: scaleX(1); opacity: 0.3; }
+  50% { transform: scaleX(0.7); opacity: 0.15; }
+}
+
+/* 배경 파티클 */
+@keyframes particleDrift {
+  0% { transform: translateY(100vh) rotate(0deg); opacity: 0; }
+  10% { opacity: 1; }
+  90% { opacity: 1; }
+  100% { transform: translateY(-10vh) rotate(720deg); opacity: 0; }
+}
+
+/* 스포트라이트 펄스 */
+@keyframes spotlightPulse {
+  0%, 100% { opacity: 0.15; transform: scale(1); }
+  50% { opacity: 0.25; transform: scale(1.05); }
+}

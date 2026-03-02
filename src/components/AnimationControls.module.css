@@ -1,0 +1,140 @@
+.controls {
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 24px;
+  padding: 28px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 400px;
+  width: 100%;
+}
+
+.playBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 16px 32px;
+  border: none;
+  border-radius: 50px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.15s, filter 0.15s;
+  letter-spacing: 0.05em;
+}
+
+.playing {
+  background: linear-gradient(135deg, #ff6b9d, #c084fc);
+  color: white;
+  box-shadow: 0 4px 20px rgba(255, 107, 157, 0.4);
+}
+
+.paused {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: white;
+  box-shadow: 0 4px 20px rgba(34, 197, 94, 0.4);
+}
+
+.playBtn:hover {
+  transform: translateY(-2px) scale(1.02);
+  filter: brightness(1.1);
+}
+
+.playBtn:active {
+  transform: translateY(0) scale(0.98);
+}
+
+.btnIcon {
+  font-size: 1.4rem;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sectionLabel {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.styleGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.styleBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px;
+  background: rgba(255,255,255,0.05);
+  border: 1.5px solid rgba(255,255,255,0.1);
+  border-radius: 14px;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.styleBtn:hover {
+  background: rgba(255,255,255,0.1);
+  color: var(--text);
+  border-color: rgba(255,255,255,0.2);
+}
+
+.styleBtn.active {
+  background: linear-gradient(135deg, rgba(255,107,157,0.25), rgba(192,132,252,0.25));
+  border-color: var(--primary);
+  color: var(--text);
+  box-shadow: 0 0 12px rgba(255, 107, 157, 0.2);
+}
+
+.speedGroup {
+  display: flex;
+  gap: 10px;
+}
+
+.speedBtn {
+  flex: 1;
+  padding: 10px;
+  background: rgba(255,255,255,0.05);
+  border: 1.5px solid rgba(255,255,255,0.1);
+  border-radius: 12px;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.speedBtn:hover {
+  background: rgba(255,255,255,0.1);
+  color: var(--text);
+}
+
+.speedBtn.active {
+  background: linear-gradient(135deg, rgba(251,191,36,0.25), rgba(245,158,11,0.25));
+  border-color: var(--accent);
+  color: var(--text);
+  box-shadow: 0 0 12px rgba(251, 191, 36, 0.2);
+}
+
+@media (max-width: 480px) {
+  .controls {
+    padding: 20px;
+    border-radius: 18px;
+  }
+  .styleGrid {
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+}

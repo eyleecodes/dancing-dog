@@ -1,0 +1,88 @@
+@import '../styles/animations.css';
+
+.stage {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 380px;
+}
+
+.spotlight {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 280px;
+  height: 340px;
+  background: radial-gradient(ellipse at 50% 0%, rgba(255, 200, 50, 0.2) 0%, transparent 70%);
+  animation: spotlightPulse 2s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.catWrapper {
+  position: relative;
+  display: inline-block;
+  will-change: transform;
+  cursor: pointer;
+  z-index: 1;
+}
+
+.catImage {
+  width: 180px;
+  height: auto;
+  display: block;
+  filter: drop-shadow(0 8px 20px rgba(0,0,0,0.4));
+}
+
+/* Dance styles */
+.bounce {
+  animation: bounce var(--duration, 1s) ease-in-out infinite;
+}
+.spin {
+  animation: spin var(--duration, 1s) linear infinite;
+}
+.wave {
+  animation: wave var(--duration, 1s) ease-in-out infinite;
+}
+.shake {
+  animation: shake var(--duration, 1s) ease-in-out infinite;
+}
+
+/* Music notes */
+.note1, .note2, .note3 {
+  position: absolute;
+  font-size: 1.8rem;
+  color: var(--accent);
+  pointer-events: none;
+  text-shadow: 0 0 10px rgba(251, 191, 36, 0.8);
+}
+.note1 {
+  top: -10px;
+  right: -20px;
+  animation: noteFloat1 1.4s ease-out infinite;
+}
+.note2 {
+  top: 20px;
+  left: -25px;
+  animation: noteFloat2 1.8s ease-out infinite 0.4s;
+}
+.note3 {
+  top: -5px;
+  left: 10px;
+  animation: noteFloat3 1.6s ease-out infinite 0.8s;
+}
+
+.shadow {
+  width: 130px;
+  height: 20px;
+  background: radial-gradient(ellipse, rgba(0,0,0,0.5) 0%, transparent 70%);
+  margin-top: -10px;
+  animation: shadowPulse 1s ease-in-out infinite;
+}
+
+@media (max-width: 480px) {
+  .catImage { width: 140px; }
+  .stage { height: 300px; }
+}

@@ -1,0 +1,100 @@
+@import './styles/animations.css';
+
+.app {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f0a1e 0%, #1a0a35 50%, #0a1a2e 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Animated background gradient */
+.app::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 20% 50%, rgba(192,132,252,0.08) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 20%, rgba(255,107,157,0.08) 0%, transparent 50%),
+    radial-gradient(ellipse at 60% 80%, rgba(251,191,36,0.05) 0%, transparent 50%);
+  pointer-events: none;
+}
+
+.particles {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.particle {
+  position: absolute;
+  bottom: -20px;
+  font-size: 1rem;
+  animation: particleDrift linear infinite;
+  user-select: none;
+}
+
+.particle::after {
+  content: '✦';
+}
+
+.particle:nth-child(2n)::after { content: '★'; }
+.particle:nth-child(3n)::after { content: '♪'; }
+.particle:nth-child(4n)::after { content: '♫'; }
+.particle:nth-child(5n)::after { content: '❋'; }
+
+.content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+  width: 100%;
+  max-width: 500px;
+}
+
+.header {
+  text-align: center;
+}
+
+.title {
+  font-size: clamp(2rem, 6vw, 3rem);
+  font-weight: 800;
+  background: linear-gradient(135deg, #ff6b9d, #c084fc, #fbbf24);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  letter-spacing: -0.02em;
+}
+
+.subtitle {
+  margin-top: 8px;
+  color: var(--text-muted);
+  font-size: 1rem;
+}
+
+.footer {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  opacity: 0.6;
+  text-align: center;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .content { gap: 24px; }
+  .app { padding: 16px; }
+}
+
+@media (min-width: 768px) {
+  .content { max-width: 460px; }
+}
